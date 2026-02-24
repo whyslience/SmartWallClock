@@ -1,0 +1,20 @@
+# Build output
+build/
+
+# ESP-IDF Components
+managed_components/
+dependencies.lock
+
+# IDE settings
+.vscode/
+
+# Other temporary or build files
+*.bin
+*.elf
+*.map
+*.o
+*.obj
+*.a
+*.pyc
+__pycache__/
+.DS_Store

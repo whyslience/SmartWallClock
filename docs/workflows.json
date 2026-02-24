@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Full Build",
+        "description": "Standard build process for the application.",
+        "steps": [
+            "idf.py build",
+            "idf.py -p COMx flash monitor"
+        ],
+        "notes": "Replace COMx with your serial port (e.g., COM3, COM5)."
+    },
+    {
+        "name": "Clean Build (Fix issues)",
+        "description": "Cleans build directory and sdkconfig, then rebuilds. Use when SDK options change.",
+        "steps": [
+            "idf.py fullclean",
+            "del sdkconfig",
+            "idf.py build",
+            "idf.py -p COMx flash monitor"
+        ],
+        "notes": "Run inside VS Code terminal (Powershell or CMD)."
+    },
+    {
+        "name": "Menuconfig (Advanced)",
+        "description": "Visual configuration for advanced users.",
+        "steps": [
+            "idf.py menuconfig"
+        ],
+        "notes": "Use this to fine-tune PSRAM, CPU frequency, or Flash size."
+    },
+    {
+        "name": "Monitor Only",
+        "description": "View serial output without flashing.",
+        "steps": [
+            "idf.py -p COMx monitor"
+        ],
+        "notes": "Useful for debugging crashes."
+    }
+]
